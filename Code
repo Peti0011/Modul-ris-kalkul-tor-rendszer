@@ -1,0 +1,41 @@
+Műveletek.py
+
+def összead(a, b ):
+    return a + b
+
+def kivon(a, b):
+    return a- b
+
+def szoroz(a, b):
+    return a* b
+
+def oszt(a, b):
+    if b == 0:
+        return "Nem lehet 0-val oszatni!"
+    return a / b
+
+
+Main.py
+
+import műveletek
+
+print("1 Összeadás ")
+print("2 Kivonás ")
+print("3 Szorzás ")
+print("4 Osztás ")
+
+választás = input("Válasssz műveletet, a számok megadásával: ")
+
+a = int(input("Első szám: "))
+b = int(input("Második szám: "))
+
+if választás == "1":
+    print(műveletek.összead(a, b))
+elif választás == "2":
+    print(műveletek.kivon(a, b))
+elif választás == "3":
+    print(műveletek.szoroz(a, b))
+elif választás == "4":
+    print(műveletek.oszt(a, b))
+else:
+    print("Hibás választás! ")
